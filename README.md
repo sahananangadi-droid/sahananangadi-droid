@@ -1,102 +1,117 @@
-<!-- Header banner (soft purple to blue gradient) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a27cff,100:55b8ff&height=190&section=header&text=Sahana%20N%20Angadi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%C2%B7%20REVA%20University%20%C2%B7%20Bengaluru&descSize=16&descAlignY=58" alt="header" />
-</p>
 
-<!-- Animated typing line -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1000&color=A27CFF&center=true&vCenter=true&width=560&lines=Learning+by+building;Python+%C2%B7+C+%C2%B7+Web+%C2%B7+Cloud;One+small+project+at+a+time+%F0%9F%8C%B8" alt="typing" />
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-CSE-a27cff?style=for-the-badge&labelColor=1b1f3a" />
-  <img src="https://img.shields.io/badge/REVA-University-55b8ff?style=for-the-badge&labelColor=1b1f3a" />
-  <img src="https://img.shields.io/badge/Based%20in-Bengaluru-9b7bff?style=for-the-badge&labelColor=1b1f3a" />
-</p>
+\<!-- ============================================== -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sahananangadi-droid&label=PROFILE+VIEWS&color=a27cff&style=for-the-badge" alt="profile views" />
-</p>
+\<!--              SAHANA'S GITHUB PROFILE           -->
+
+\<!-- ============================================== -->
+
+\<!-- HEADER BANNER -->
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:a27cff,100:55b8ff&height=190&section=header&text=Sahana%20N%20Angadi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%C2%B7%20REVA%20University%20%C2%B7%20Bengaluru&descSize=16&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0\:a27cff,100:55b8ff\&height=190\&section=header\&text=Sahana%20N%20Angadi\&fontSize=40\&fontColor=ffffff\&fontAlignY=38\&desc=CSE%20Student%20%C2%B7%20REVA%20University%20%C2%B7%20Bengaluru\&descSize=16\&descAlignY=58)" width="100%" alt="Sahana N Angadi banner"/> \</p>
+
+\<!-- TYPING ANIMATION -->
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1000&color=A27CFF&center=true&vCenter=true&width=560&lines=Learning+by+building;Python+%C2%B7+C+%C2%B7+Java+%C2%B7+Web;One+small+project+at+a+time+%F0%9F%8C%B8](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3200\&pause=1000\&color=A27CFF\&center=true\&vCenter=true\&width=560\&lines=Learning+by+building;Python+%C2%B7+C+%C2%B7+Java+%C2%B7+Web;One+small+project+at+a+time+%F0%9F%8C%B8)" alt="Typing animation"/> \</p>
+
+\<!-- PROFILE BADGES -->
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/B.Tech-CSE-a27cff?style=for-the-badge&labelColor=1b1f3a](https://img.shields.io/badge/B.Tech-CSE-a27cff?style=for-the-badge\&labelColor=1b1f3a)" alt="B.Tech CSE"/>   \<img src="[https://img.shields.io/badge/REVA-University-55b8ff?style=for-the-badge&labelColor=1b1f3a](https://img.shields.io/badge/REVA-University-55b8ff?style=for-the-badge\&labelColor=1b1f3a)" alt="REVA University"/>   \<img src="[https://img.shields.io/badge/Based%20in-Bengaluru-9b7bff?style=for-the-badge&labelColor=1b1f3a](https://img.shields.io/badge/Based%20in-Bengaluru-9b7bff?style=for-the-badge\&labelColor=1b1f3a)" alt="Bengaluru"/> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sahananangadi-droid&label=PROFILE+VIEWS&color=a27cff&style=for-the-badge](https://komarev.com/ghpvc/?username=sahananangadi-droid\&label=PROFILE+VIEWS\&color=a27cff\&style=for-the-badge)" alt="Profile views"/> \</p>
 
 ---
 
-### 🌱 What I'm up to
+## 🌸 About Me
 
-- 🎓 Computer Science student at REVA University
-- 💻 Exploring web development, HTTP and WebSockets, and cloud computing
-- 🧩 Practising problem solving with C and Python
-- 🎯 Goal: become a good software developer and contribute to open source
+Hi! I'm **Sahana N Angadi**, a Computer Science engineering student at REVA University.
 
-### 🛠️ Tech stack
+I enjoy learning new technologies, building projects and improving my programming skills one step at a time.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,php,git,github,vscode&theme=dark" alt="tech stack" />
-</p>
+- 🎓 B.Tech Computer Science Engineering student
+- 💻 Learning Python, C and Java
+- 🌐 Exploring Web Development
+- ☁️ Interested in Cloud Computing
+- 🧩 Practising Data Structures and Problem Solving
+- 🎯 Goal: Become a good software developer and contribute to open source.
 
-### 🚀 Things I've built
+---
 
-| Project | What it is |
-|---|---|
-| [📹 cctv-ai-dashboard](https://github.com/sahananangadi-droid/cctv-ai-dashboard) | AI-assisted dashboard for CCTV monitoring and analytics |
-| [💸 expense-tracker](https://github.com/sahananangadi-droid/expense-tracker) | Track expenses with categories, a monthly budget and a spending chart. [🌐 Live demo](https://sahananangadi-droid.github.io/expense-tracker/) · [📋 Project board](https://github.com/users/sahananangadi-droid/projects/1) |
-| [🚪 visitor-tracker](https://github.com/sahananangadi-droid/visitor-tracker) | Visitor entry system with webcam photos, built with Node.js and Express |
-| [✅ task-manager](https://github.com/sahananangadi-droid/task-manager) | Organise and manage daily activities |
-| [🗓️ booking-system](https://github.com/sahananangadi-droid/booking-system) | Reservation and booking system to understand application workflows |
-| [🏏 IPL-Ticket-Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches |
-| [🎨 2DGraphicsEditor](https://github.com/sahananangadi-droid/2DGraphicsEditor) | A small 2D graphics editor built in C |
+## 🛠️ Tech Stack
 
-### 🧠 Problem solving, data structures & Java
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,python,java,html,css,php,js,git,github,vscode,mysql&theme=dark](https://skillicons.dev/icons?i=c,python,java,html,css,php,js,git,github,vscode,mysql\&theme=dark)" alt="Tech stack"/> \</p>
 
-- Practising problem solving on LeetCode with C
-- Learning data structures and using them to solve coding problems
-- Learning Java and object-oriented programming
-- Profile: [leetcode.com/u/Cjug8Hi5Kc](https://leetcode.com/u/Cjug8Hi5Kc/)
+---
 
+## 🚀 Things I've Built
 
-### 📊 My GitHub Statistics
+| Project                                                                            | Description                                                         |
+| :--------------------------------------------------------------------------------- | :------------------------------------------------------------------ |
+| 📹 [CCTV AI Dashboard](https://github.com/sahananangadi-droid/cctv-ai-dashboard)   | AI-assisted dashboard for CCTV monitoring and analytics             |
+| 💸 [Expense Tracker](https://github.com/sahananangadi-droid/expense-tracker)       | Track expenses with categories, monthly budgets and spending charts |
+| 🚪 [Visitor Tracker](https://github.com/sahananangadi-droid/visitor-tracker)       | Visitor entry system with webcam photos using Node.js and Express   |
+| ✅ [Task Manager](https://github.com/sahananangadi-droid/task-manager)              | Organise and manage daily activities                                |
+| 🗓️ [Booking System](https://github.com/sahananangadi-droid/booking-system)        | Reservation and booking system                                      |
+| 🏏 [IPL Ticket Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches                          |
+| 🎨 [2D Graphics Editor](https://github.com/sahananangadi-droid/2DGraphicsEditor)   | A small 2D graphics editor built in C                               |
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahananangadi-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1021&title_color=a27cff&icon_color=55b8ff&text_color=ffffff" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahananangadi-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1021&title_color=a27cff&text_color=ffffff" />
-</p>
+---
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021&ring=a27cff&fire=55b8ff&currStreakLabel=ffffff" />
-</p>
+## 🧠 Problem Solving, Data Structures & Java
 
+- Practising problem solving on LeetCode using C.
+- Learning Data Structures and Algorithms.
+- Exploring Object-Oriented Programming in Java.
+- Improving logical thinking through coding challenges.
 
-### 🎯 Current focus
+\<p align="center">   \<a href="[https://leetcode.com/u/Cjug8Hi5Kc/](https://leetcode.com/u/Cjug8Hi5Kc/)">     \<img src="[https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a> \</p>
 
-- Building small, complete projects and putting them online
-- Strengthening C, Python and Java through daily practice
-- Building a solid base in data structures
-- Exploring web development and cloud computing
+---
 
-### 🤝 Looking to collaborate on
+## 📊 GitHub Streak
 
-- Beginner-friendly open-source projects
-- Web and Python projects with fellow students
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021&ring=a27cff&fire=55b8ff&currStreakLabel=ffffff](https://streak-stats.demolab.com?user=sahananangadi-droid\&theme=tokyonight\&hide_border=true\&background=0d1021\&ring=a27cff\&fire=55b8ff\&currStreakLabel=ffffff)" width="70%" alt="GitHub contribution streak"/> \</p>
 
-### 🌸 Happy side of me
+---
 
-- 🎭 I enjoy acting and dancing
-- 📚 I love reading books
-- 🎧 Music is always on while I code
-- 🏃‍♀️ Daily exercise keeps me going
-- ✨ Always up for learning something new
+## 🎯 Currently Focusing On
 
-### 💬 Let's connect
+- Building small and complete projects.
+- Strengthening C, Python and Java.
+- Learning Data Structures and Algorithms.
+- Exploring Web Development.
+- Understanding Cloud Computing.
+- Becoming more consistent with GitHub contributions.
 
-<p align="center">
-  <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/sahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <!-- Add this once your portfolio is live: -->
-  <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
-</p>
+---
 
-<p align="center"><i>"Small steps, big dreams, one commit at a time ✨"</i></p>
+## 🤝 Open to Collaboration
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:55b8ff,100:a27cff&height=110&section=footer" alt="footer" />
-</p>
+- Beginner-friendly open-source projects.
+- Web development projects.
+- Python projects.
+- Learning and building with fellow developers.
+
+---
+
+## 🌷 Beyond Coding
+
+- 🎭 Acting and dancing
+- 📚 Reading books
+- 🎧 Listening to music
+- 🏃‍♀️ Daily exercise
+- ✨ Learning something new every day
+
+---
+
+## 💬 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/sahananangadi-droid](https://github.com/sahananangadi-droid)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/sahana-n-angadi](https://www.linkedin.com/in/sahana-n-angadi)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:sahananangadi\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+
+\<p align="center">   \<i>"Small steps, big dreams, one commit at a time ✨"\</i> \</p>
+
+\<!-- FOOTER -->
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:55b8ff,100\:a27cff&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:55b8ff,100\:a27cff\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
+\</p>
