@@ -69,7 +69,7 @@
 - Beginner-friendly open-source projects
 - Web and Python projects with fellow students
 
-### 🌸 A little more about me
+### 🌸 Happy side of me
 
 - 🎭 I enjoy acting and dancing
 - 📚 I love reading books
