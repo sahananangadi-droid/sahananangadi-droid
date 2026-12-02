@@ -44,12 +44,12 @@
 | [🏏 IPL-Ticket-Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches |
 | [🎨 2DGraphicsEditor](https://github.com/sahananangadi-droid/2DGraphicsEditor) | A small 2D graphics editor built in C |
 
-### 📊 GitHub corner
+### 🧠 Competitive programming
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahananangadi-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1021" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahananangadi-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1021" alt="top languages" />
-</p>
+- Practising problem solving on LeetCode with C
+- Profile: [leetcode.com/u/Cjug8Hi5Kc](https://leetcode.com/u/Cjug8Hi5Kc/)
+
+### 📊 GitHub corner
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021" alt="streak" />
@@ -78,8 +78,8 @@
 
 <p align="center">
   <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM-ID"><img src="https://img.shields.io/badge/Instagram-9b7bff?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/Ysahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Cjug8Hi5Kc/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- Add this once your portfolio is live: -->
   <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
