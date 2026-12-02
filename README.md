@@ -52,11 +52,18 @@
 - Learning Java and object-oriented programming
 - Profile: [leetcode.com/u/Cjug8Hi5Kc](https://leetcode.com/u/Cjug8Hi5Kc/)
 
-### 📊 GitHub corner
+
+### 📊 My GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021" alt="streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahananangadi-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1021&title_color=a27cff&icon_color=55b8ff&text_color=ffffff" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahananangadi-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1021&title_color=a27cff&text_color=ffffff" />
 </p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021&ring=a27cff&fire=55b8ff&currStreakLabel=ffffff" />
+</p>
+
 
 ### 🎯 Current focus
 
