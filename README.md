@@ -44,9 +44,11 @@
 | [🏏 IPL-Ticket-Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches |
 | [🎨 2DGraphicsEditor](https://github.com/sahananangadi-droid/2DGraphicsEditor) | A small 2D graphics editor built in C |
 
-### 🧠 Competitive programming
+### 🧠 Problem solving, data structures & Java
 
 - Practising problem solving on LeetCode with C
+- Learning data structures and using them to solve coding problems
+- Learning Java and object-oriented programming
 - Profile: [leetcode.com/u/Cjug8Hi5Kc](https://leetcode.com/u/Cjug8Hi5Kc/)
 
 ### 📊 GitHub corner
@@ -58,7 +60,8 @@
 ### 🎯 Current focus
 
 - Building small, complete projects and putting them online
-- Strengthening C and Python through daily practice
+- Strengthening C, Python and Java through daily practice
+- Building a solid base in data structures
 - Exploring web development and cloud computing
 
 ### 🤝 Looking to collaborate on
@@ -78,8 +81,7 @@
 
 <p align="center">
   <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/Ysahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/Cjug8Hi5Kc/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.linkedin.com/in/sahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- Add this once your portfolio is live: -->
   <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
