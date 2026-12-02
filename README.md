@@ -78,13 +78,14 @@
 
 <p align="center">
   <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/sahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/YOUR-INSTAGRAM-ID"><img src="https://img.shields.io/badge/Instagram-9b7bff?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- Add this once your portfolio is live: -->
   <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
 </p>
 
-<p align="center"><i>"Learning, building, and blooming 🌷"</i></p>
+<p align="center"><i>"Small steps, big dreams, one commit at a time ✨"</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:55b8ff,100:a27cff&height=110&section=footer" alt="footer" />
