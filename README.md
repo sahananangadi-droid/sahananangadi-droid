@@ -44,7 +44,18 @@ I love exploring technology, learning programming and turning ideas into project
 
 ## 🏆 GitHub Achievements
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=sahananangadi-droid&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4&margin-w=12)
+### 🦈 Pull Shark
+
+**Pull Shark** — Opened pull requests that have been merged.
+
+### ⚡ Quickdraw
+
+**Quickdraw** — Gitty up!
+
+- <badge>100% unlocked</badge>
+- **Unlocked:** December 2, 2026
+- **Achievement history:** [sahananangadi-droid/expense-tracker#10](https://github.com/sahananangadi-droid/expense-tracker/issues/10)
+- **Milestone:** Issue closed within 5 minutes of opening.
 
 ---
 
@@ -76,10 +87,13 @@ I love exploring technology, learning programming and turning ideas into project
 
 ## 🧠 Problem Solving
 
-- Practising coding problems on [LeetCode](https://leetcode.com/u/Cjug8Hi5Kc/) using C.
+Practising programming and improving my logical thinking through coding challenges.
+
 - Learning Data Structures and Algorithms.
 - Exploring Object-Oriented Programming in Java.
-- Improving logical thinking through coding challenges.
+- Solving coding problems using C.
+
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Cjug8Hi5Kc/)
 
 ---
 
@@ -114,10 +128,11 @@ I love exploring technology, learning programming and turning ideas into project
 [![GitHub](https://img.shields.io/badge/GitHub-18172B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sahananangadi-droid)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahana-n-angadi)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahananangadi@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Cjug8Hi5Kc/)
 
 ---
 
-*"Small steps, big dreams, one commit at a time ✨"*
+<p align="center">
+  <i>Small steps, big dreams, one commit at a time ✨</i>
+</p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:55c8e8,100:8b6cff&height=110&section=footer)
