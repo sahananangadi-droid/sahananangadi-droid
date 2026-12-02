@@ -39,6 +39,7 @@
 |---|---|
 | [📹 cctv-ai-dashboard](https://github.com/sahananangadi-droid/cctv-ai-dashboard) | AI-assisted dashboard for CCTV monitoring and analytics |
 | [💸 expense-tracker](https://github.com/sahananangadi-droid/expense-tracker) | Track expenses with categories, a monthly budget and a spending chart. [🌐 Live demo](https://sahananangadi-droid.github.io/expense-tracker/) · [📋 Project board](https://github.com/users/sahananangadi-droid/projects/1) |
+| [🚪 visitor-tracker](https://github.com/sahananangadi-droid/visitor-tracker) | Visitor entry system with webcam photos, built with Node.js and Express |
 | [✅ task-manager](https://github.com/sahananangadi-droid/task-manager) | Organise and manage daily activities |
 | [🗓️ booking-system](https://github.com/sahananangadi-droid/booking-system) | Reservation and booking system to understand application workflows |
 | [🏏 IPL-Ticket-Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches |
@@ -81,7 +82,7 @@
 
 <p align="center">
   <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- Add this once your portfolio is live: -->
   <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
