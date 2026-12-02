@@ -1,1 +1,91 @@
-# Sahana-N-Angadi
+<!-- Header banner (soft purple to blue gradient) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a27cff,100:55b8ff&height=190&section=header&text=Sahana%20N%20Angadi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%C2%B7%20REVA%20University%20%C2%B7%20Bengaluru&descSize=16&descAlignY=58" alt="header" />
+</p>
+
+<!-- Animated typing line -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1000&color=A27CFF&center=true&vCenter=true&width=560&lines=Learning+by+building;Python+%C2%B7+C+%C2%B7+Web+%C2%B7+Cloud;One+small+project+at+a+time+%F0%9F%8C%B8" alt="typing" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-CSE-a27cff?style=for-the-badge&labelColor=1b1f3a" />
+  <img src="https://img.shields.io/badge/REVA-University-55b8ff?style=for-the-badge&labelColor=1b1f3a" />
+  <img src="https://img.shields.io/badge/Based%20in-Bengaluru-9b7bff?style=for-the-badge&labelColor=1b1f3a" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sahananangadi-droid&label=PROFILE+VIEWS&color=a27cff&style=for-the-badge" alt="profile views" />
+</p>
+
+---
+
+### 🌱 What I'm up to
+
+- 🎓 Computer Science student at REVA University
+- 💻 Exploring web development, HTTP and WebSockets, and cloud computing
+- 🧩 Practising problem solving with C and Python
+- 🎯 Goal: become a good software developer and contribute to open source
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,php,git,github,vscode&theme=dark" alt="tech stack" />
+</p>
+
+### 🚀 Things I've built
+
+| Project | What it is |
+|---|---|
+| [📹 cctv-ai-dashboard](https://github.com/sahananangadi-droid/cctv-ai-dashboard) | AI-assisted dashboard for CCTV monitoring and analytics |
+| [💸 expense-tracker](https://github.com/sahananangadi-droid/expense-tracker) | Track daily expenses and manage budgets |
+| [✅ task-manager](https://github.com/sahananangadi-droid/task-manager) | Organise and manage daily activities |
+| [🗓️ booking-system](https://github.com/sahananangadi-droid/booking-system) | Reservation and booking system to understand application workflows |
+| [🏏 IPL-Ticket-Booking](https://github.com/sahananangadi-droid/IPL-Ticket-Booking) | Ticket booking application for IPL matches |
+| [🎨 2DGraphicsEditor](https://github.com/sahananangadi-droid/2DGraphicsEditor) | A small 2D graphics editor built in C |
+
+### 📊 GitHub corner
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahananangadi-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1021" alt="stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahananangadi-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1021" alt="top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sahananangadi-droid&theme=tokyonight&hide_border=true&background=0d1021" alt="streak" />
+</p>
+
+### 🎯 Current focus
+
+- Building small, complete projects and putting them online
+- Strengthening C and Python through daily practice
+- Exploring web development and cloud computing
+
+### 🤝 Looking to collaborate on
+
+- Beginner-friendly open-source projects
+- Web and Python projects with fellow students
+
+### 🌸 A little more about me
+
+- 🎭 I enjoy acting and dancing
+- 📚 I love reading books
+- 🎧 Music is always on while I code
+- 🏃‍♀️ Daily exercise keeps me going
+- ✨ Always up for learning something new
+
+### 💬 Let's connect
+
+<p align="center">
+  <a href="https://github.com/sahananangadi-droid"><img src="https://img.shields.io/badge/GitHub-1b1f3a?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sahana-n-angadi"><img src="https://img.shields.io/badge/LinkedIn-55b8ff?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="mailto:sahananangadi@gmail.com"><img src="https://img.shields.io/badge/Email-a27cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <!-- Add this once your portfolio is live: -->
+  <!-- <a href="https://sahananangadi-droid.github.io"><img src="https://img.shields.io/badge/Portfolio-9b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
+</p>
+
+<p align="center"><i>"Learning, building, and blooming 🌷"</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:55b8ff,100:a27cff&height=110&section=footer" alt="footer" />
+</p>
