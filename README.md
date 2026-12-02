@@ -4,6 +4,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a27cff,100:55b8ff&height=190&section=header&text=Sahana%20N%20Angadi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%C2%B7%20REVA%20University%20%C2%B7%20Bengaluru&descSize=16&descAlignY=58" alt="header" />
 </p>
 
+<!-- Animated purple-blue particle ring -->
+<p align="center">
+  <img src="purple-blue-particle-ring.gif" width="280" alt="Purple and blue animated particle ring" />
+</p>
+
 <!-- Animated typing line -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1000&color=A27CFF&center=true&vCenter=true&width=560&lines=Learning+by+building;Python+%C2%B7+C+%C2%B7+Web+%C2%B7+Cloud;One+small+project+at+a+time+%F0%9F%8C%B8" alt="typing" />
